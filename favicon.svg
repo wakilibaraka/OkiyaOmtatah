@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Okiya 2027">
+  <rect width="64" height="64" fill="#0B132B"/>
+  <rect x="0" y="26" width="64" height="4" fill="#FFFFFF"/>
+  <rect x="0" y="30" width="64" height="8" fill="#D90429"/>
+  <rect x="0" y="38" width="64" height="4" fill="#0E7A3C"/>
+  <circle cx="32" cy="32" r="17" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  <path d="M15 32h34" stroke="#D90429" stroke-width="6"/>
+</svg>
